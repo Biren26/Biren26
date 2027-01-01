@@ -6,8 +6,6 @@
 
 Computer Engineering student passionate about backend development, AI engineering, and building practical applications.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Biren26-181717?style=for-the-badge&logo=github)](https://github.com/Biren26)
-
 </div>
 
 ---
@@ -96,6 +94,10 @@ Computer Engineering student passionate about backend development, AI engineerin
 
 <div align="center">
 
+<a href="https://birendra-portfolio-lake.vercel.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
+&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/biren-rawat-8a0328315/">
   <img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn"/>
 </a>
